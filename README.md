@@ -1,3 +1,14 @@
+# EXPLICATION
+
+Dans le cadre d'une SAE astrophoto réalisée du 5 au 9 janvier 2026, nous avons dû réaliser par groupe de 3 un logiciel de traitement de fichier `.fits`. 
+
+
+## fait par : 
+
+- Maxence LAURENCE 
+- Mathys LEVITRE 
+- Neda KHELIFI 
+
 # Project Documentation SAE astrophoto 2026 
 
 ## Installation
@@ -43,9 +54,3 @@ pour lancer le programme avec l'interface graphique :
 ```bash
 python ./main.py
 ``` 
-
-## fait par : 
-
-- Maxence LAURENCE 
-- Mathys LEVITRE 
-- Neda KHELIFI 
